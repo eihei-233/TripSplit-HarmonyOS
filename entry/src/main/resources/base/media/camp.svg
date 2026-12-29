@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="208" viewBox="0 0 360 208" preserveAspectRatio="none" aria-hidden="true">
+ <defs>
+  <linearGradient id="sky" x2="85%" y2="100%"><stop stop-color="#cff0de"/><stop offset="100%" stop-color="#eef6d4"/></linearGradient>
+  <linearGradient id="fog"><stop offset="0" stop-color="#d9f2df"/><stop offset="63%" stop-color="#d9f2df" stop-opacity="0"/></linearGradient>
+  <path id="pine" d="M0 0l-9 21h4l-9 16h9l-11 17h32L5 37h9L5 21h4Z"/>
+ </defs>
+ <path fill="url(#sky)" d="M0 0h360v208H0z"/>
+ <circle cx="291" cy="57" r="25" fill="#ffbf65"/>
+ <path fill="#fff" opacity=".8" d="M185 48q2-7 13-6q7-20 26-5q10-3 17 11zM300 79q7-10 17-8q11-18 23-1q13 0 17 9z"/>
+ <path fill="#a4d8bb" d="M99 151L217 68L239 90L263 67L335 137L360 97V212H99Z"/>
+ <path fill="#f7fae2" d="M196 83L217 68L239 90L219 80L213 84L210 79ZM245 84L263 67L281 85L262 77L254 83L254 78Z"/>
+ <path fill="#63b79c" d="M121 172L234 97L285 128L346 76L360 91V201H121Z"/>
+ <path fill="#32917c" d="M162 172Q204 149 246 140T360 102V184Z"/>
+ <path fill="#74cbb6" d="M123 161Q195 144 272 156T360 160V208H113Z"/>
+ <path fill="#c7edde" d="M140 163h135l-64 6h39l-70 7h45l-39 7h49l-47 5H116Z"/>
+ <path fill="#3d9c76" d="M138 204Q205 176 256 181T360 157V210H120Z"/>
+ <g fill="#167160"><path transform="translate(340 98) scale(1.4)" d="M0 0l-9 21h4l-9 16h9l-11 17h32L5 37h9L5 21h4Z"/><path transform="translate(311 116) scale(.95)" d="M0 0l-9 21h4l-9 16h9l-11 17h32L5 37h9L5 21h4Z"/><path transform="translate(241 128) scale(.65)" d="M0 0l-9 21h4l-9 16h9l-11 17h32L5 37h9L5 21h4Z"/></g>
+ <path fill="#17594b" d="M173 208Q226 175 297 177T360 163V210Z"/>
+ <path fill="#f8a647" d="M220 181L252 135L305 143L333 180Z"/>
+ <path fill="#ffdc8d" d="M220 181L252 135L282 181Z"/>
+ <path fill="#3b5546" d="M237 181L252 147L268 181Z"/>
+ <path stroke="#ffebc8" d="M251 135l-40 47m94-39l35 38" fill="none" stroke-width="1.5"/>
+ <path fill="#ef893d" d="M282 181l51-1-6-8-51 1Z"/>
+ <path d="M261 37l6 3 4-6m-24 22 5 2 4-4m-23-26 6 3 4-6" stroke="#346957" stroke-width="1.7" fill="none" stroke-linecap="round"/>
+ <path fill="url(#fog)" d="M0 0h360v208H0Z"/>
+</svg>

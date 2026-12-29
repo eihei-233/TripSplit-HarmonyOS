@@ -1,0 +1,25 @@
+/local.properties
+/.idea/
+/.sign/
+.hvigor/
+oh_modules/
+build/
+*.p12
+*.cer
+*.p7b
+
+# 本地配置、签名和构建产物
+.env
+.env.*
+*.key
+*.pem
+*.jks
+*.keystore
+*.hap
+*.app
+*.hsp
+*.har
+*.log
+*.zip
+*.docx
+*.mp4
