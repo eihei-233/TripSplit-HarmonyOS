@@ -4,11 +4,11 @@ import { Ledger, sample, validLedger } from './Ledger'
 export class Store {
   private path: string = ''
 
-  load(dir: string): Ledger {
+  async load(dir: string): Promise<Ledger> {
     this.path = dir + '/trips.json'
     try {
-      if (!fs.accessSync(this.path)) return sample()
-      const data = JSON.parse(fs.readTextSync(this.path)) as Ledger
+      if (!(await fs.access(this.path))) return sample()
+      const data: Ledger = JSON.parse(await fs.readText(this.path)) as Ledger
       if (!validLedger(data)) throw new Error('Invalid ledger')
       return data
     } catch {

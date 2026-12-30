@@ -31,6 +31,7 @@ struct Index {
   private store: Store = new Store()
   @State data: Ledger = sample()
   @State result: Result = calculate(this.data.books[0])
+  @State loading: boolean = true
   @State failed: boolean = false
   @State editIndex: number = -1
   @State price: string = ''
@@ -44,13 +45,19 @@ struct Index {
   @State error: string = ''
 
   aboutToAppear(): void {
+    this.loadLedger()
+  }
+
+  private async loadLedger(): Promise<void> {
     try {
       const context = this.getUIContext().getHostContext()
       if (!context) throw new Error('Missing context')
-      this.data = this.store.load(context.filesDir)
+      this.data = await this.store.load(context.filesDir)
       this.result = calculate(this.book())
     } catch {
       this.failed = true
+    } finally {
+      this.loading = false
     }
   }
 
@@ -568,7 +575,9 @@ struct Index {
 
   build() {
     Navigation(this.paths) {
-      if (this.failed) {
+      if (this.loading) {
+        LoadingProgress().width(40).height(40).color(green)
+      } else if (this.failed) {
         Text('无法打开本地账本。原文件已保留，请检查设备存储后重新启动。')
           .padding(28).fontSize(16).fontColor(red)
       } else {
